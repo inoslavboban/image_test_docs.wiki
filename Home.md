@@ -1,1 +1,1 @@
-Welcome to the image_test_docs wiki!
+This is a documentation for Image project.
